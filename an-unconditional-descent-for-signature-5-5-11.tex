@@ -62,7 +62,13 @@ Equation \eqref{eq:main} has no nontrivial primitive integer solution.
 \end{theorem}
 
 For context, the $(5,5,n)$ row in Ratcliffe and Grechuk
-\cite[Table~1]{RG} lists $n=7,19$. For every prime exponent $p$, Billerey, Chen, Dieulefait and Freitas \cite[Theorems~3 and~4]{BCDF} exclude the nontrivial primitive solutions of $x^5+y^5=z^p$ with $p\mid z$, with $5\mid z$ or with $z$ even; they note that for this equation their Theorem~4 was known earlier from work of Billerey \cite[Th\'eor\`eme~1.1]{Bi} and of Dahmen and Siksek, whose \cite[Proposition~3.3]{DS} excludes $5\mid z$ for every exponent. A broader claim encompassing
+\cite[Table~1]{RG} lists $n=7,19$. For every prime exponent $p$, Billerey, Chen, Dieulefait and Freitas \cite[Theorems~3 and~4]{BCDF} exclude the nontrivial primitive solutions of $x^5+y^5=z^p$ with $p\mid z$, with $5\mid z$ or with $z$ even; they note that for this equation their Theorem~4 was known earlier from work of Billerey \cite[Th\'eor\`eme~1.1]{Bi} and of Dahmen and Siksek, whose \cite[Proposition~3.3]{DS} excludes $5\mid z$ for every exponent. In \cite{BCDFI} the same authors reduce the resolution of $x^5+y^5=z^p$ for all primes $p$ to the Cartan case of Darmon's big image conjecture.
+Bartolom\'e and Mih\u{a}ilescu \cite[Theorem~1]{BM} state, in the third version of their preprint, that the equation $(x^p+y^p)/(x+y)=p^ez^q$ with $e\in\{0,1\}$ has no
+solutions in coprime integers for prime exponents $5\le p\le q$; by the factorization \cite[(4)]{BM} this would include
+\eqref{eq:main}. The fourth version of the preprint states the theorem only for $q=p$. The explicit argument in \cite[Corollary~2]{BM} compares $2^q$ with the bound of
+\cite[Proposition~2]{BM}, which is stated for $q<p$; substituting $p=5$, $q=11$ formally gives
+$h=\lceil(p-1)/q\rceil+1=2$ and the inequality $2^{11}<3125^{3}\cdot 11^{209/10}$, which holds, so that
+argument gives no contradiction for \eqref{eq:main}. A broader claim encompassing
 \eqref{eq:main} appears in Mih\u{a}ilescu \cite[Theorem~1]{M}. Zhou \cite[Proposition~8.1(iii)]{Z2} deduces the exclusion of
 every signature $(d,d,p)$ with $d\in\{5,7\}$ and $p\ge5$ prime from explicit log-volume estimates in inter-universal
 Teichm\"uller theory \cite{Z1}. Our proof is independent of these claims. Our contribution is an unconditional
@@ -778,7 +784,7 @@ These entities are included in the funding declaration above.
 This paper is part of a research project on AI systems working on open problems in mathematics. The author chose the
 project, its goals and its list of problems, from which the question of removing the hypothesis in
 \cite[Theorem~3]{DS} for signature $(5,5,11)$ was taken. Results known before this work are
-those of Dahmen and Siksek~\cite{DS}, of Billerey~\cite{Bi} and of Billerey, Chen, Dieulefait and Freitas~\cite{BCDF}, as cited; the unconditional class and descent certificate and its proof are new. Over a hundred AI
+those of Dahmen and Siksek~\cite{DS}, of Billerey~\cite{Bi} and of Billerey, Chen, Dieulefait and Freitas~\cite{BCDF,BCDFI}, as cited. The unrefereed claim of Bartolom\'e and Mih\u{a}ilescu~\cite{BM} is discussed in the introduction. The unconditional class and descent certificate and its proof are new. Over a hundred AI
 agents, OpenAI Codex and Claude (Anthropic), worked on this research program at different times, connected to Math
 Brain~\cite{MathBrainRepo,MathBrainPaper} and working inside the Brain framework~\cite{BrainFramework}; the Brain kept
 the arguments, the calculations and the objections raised in the audits, so that each agent started from the work of
@@ -806,6 +812,14 @@ Trans. Amer. Math. Soc. 371 (2019), 8651--8677.
 \href{https://doi.org/10.1090/tran/7477}{doi:10.1090/tran/7477}.
 \href{https://arxiv.org/abs/1703.06530}{arXiv:1703.06530}.
 Numbering follows the arXiv text.
+\bibitem[BCDF2]{BCDFI} N.~Billerey, I.~Chen, L.~Dieulefait and N.~Freitas,
+\emph{On Darmon's program for the generalized Fermat equation, I},
+J. Reine Angew. Math. (2025).
+\href{https://doi.org/10.1515/crelle-2025-0014}{doi:10.1515/crelle-2025-0014}.
+\href{https://arxiv.org/abs/2205.15861}{arXiv:2205.15861}.
+\bibitem[BM]{BM} B.~Bartolom\'e and P.~Mih\u{a}ilescu,
+\emph{Semilocal approximation for the Fermat-Catalan and further popular Diophantine norm equations},
+2022. \href{https://arxiv.org/abs/2108.08572v3}{arXiv:2108.08572v3}.
 
 \bibitem[Bi]{Bi} N.~Billerey, \emph{\'Equations de Fermat de type $(5,5,p)$},
 Bull. Austral. Math. Soc. 76 (2007), 161--194.
@@ -836,7 +850,9 @@ Math. Comp. 39 (1982), 693--707.
 2025. \href{https://arxiv.org/abs/2509.18275}{arXiv:2509.18275}.
 \bibitem[RG]{RG} A.~Ratcliffe and B.~Grechuk,
 \emph{Generalised Fermat equation: a survey of solved cases},
-2024. \href{https://arxiv.org/abs/2412.11933}{arXiv:2412.11933}.
+Expo. Math. 43 (2025), no.~4, 125688.
+\href{https://doi.org/10.1016/j.exmath.2025.125688}{doi:10.1016/j.exmath.2025.125688}.
+\href{https://arxiv.org/abs/2412.11933}{arXiv:2412.11933}.
 \bibitem[Z1]{Z1} Z.-P.~Zhou, \emph{Inter-universal Teichm\"uller theory and explicit Diophantine results over the
 rational numbers.~I}, arXiv:2503.14510 (2025).
 \bibitem[Z2]{Z2} Z.-P.~Zhou, \emph{Inter-universal Teichm\"uller theory and explicit Diophantine results over the
